@@ -12,7 +12,10 @@ from langchain_classic.chains import ConversationChain
 
 load_dotenv()
 
-os.environ["GROQ_API_KEY"] = os.getenv("GROQ_API_KEY")
+load_dotenv()
+groq_api_key = os.getenv("GROQ_API_KEY") or st.secrets["GROQ_API_KEY"]
+os.environ["GROQ_API_KEY"] = groq_api_key
+# os.environ["GROQ_API_KEY"] = os.getenv("GROQ_API_KEY")
 
 #streamlit
 st.set_page_config(page_title="💬Chatbot")
