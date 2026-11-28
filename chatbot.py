@@ -20,7 +20,7 @@ os.environ["GROQ_API_KEY"] = groq_api_key
 #streamlit
 st.set_page_config(page_title="💬Chatbot")
 
-st.title("💬 Conversational Chatbot with Message History")
+st.title("💬 Ready When you Are! - Groq Chatbot")
 
 # side bar control
 
